@@ -85,11 +85,11 @@
   ┌─────────────────────────────────────────┐
   │         LEETCODE STATS (LIVE)           │
   ├──────────────────┬──────────────────────┤
-  │  Total Solved    │  315                 │
+  │  Total Solved    │  316                 │
   │  Easy            │  78  🟢              │
-  │  Medium          │  175  🟡              │
+  │  Medium          │  176  🟡              │
   │  Hard            │  62  🔴              │
-  │  Acceptance      │  89.46%              │
+  │  Acceptance      │  89.48%              │
   │  Language        │  C++                 │
   │  Goal            │  350+ by Dec 2026    │
   └──────────────────┴──────────────────────┘
@@ -104,7 +104,7 @@
 <!-- LC_READY_START -->
 ```
   [████████████████████] Distributed Systems    → Architected in Production
-  [████████████████░░░░] DSA in C++ (315+)      → Daily Practice
+  [████████████████░░░░] DSA in C++ (316+)      → Daily Practice
   [██████████████░░░░░░] Graphs & DP            → Active Focus
   [████████████████████] AI Integration         → Shipped to Production
   [████████████░░░░░░░░] System Design          → Building Intuition
